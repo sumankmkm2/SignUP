@@ -63,7 +63,7 @@ class _SignUpState extends State<SignUp> {
       return false;
     }
 
-    return true; // Everything is correct!
+    return true;
   }
 
   void showError(String message) {
@@ -90,7 +90,6 @@ class _SignUpState extends State<SignUp> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // ----------- TOP CENTER TITLE -----------
               Center(
                 child: Column(
                   children: [
@@ -116,7 +115,6 @@ class _SignUpState extends State<SignUp> {
 
               SizedBox(height: 20),
 
-              // ----------- FIRST NAME -----------
               Text(
                 "First Name",
                 style: TextStyle(
@@ -205,8 +203,6 @@ class _SignUpState extends State<SignUp> {
                       );
                     }
                   },
-
-                  // ✅ You forgot THIS part ↓↓↓
                   child: Text(
                     "SUBMIT",
                     style: TextStyle(
